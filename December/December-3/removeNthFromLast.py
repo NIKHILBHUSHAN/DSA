@@ -16,7 +16,7 @@ class Solution:
         '''
         dummy=ListNode(0)
         dummy.next=head
-        first=dummy
+        first=dummy 
         second=dummy
         for i in range(n+1):
             if first==None:
